@@ -4,7 +4,7 @@
 
 A simple tauri bundler for ChatGPT website.
 
-Only macOS build is maintained in the [releases](https://github.com/Akagi201/chatgpt-desktop/releases/latest) page
+Only macOS build is maintained in the [releases](https://github.com/Oyase-shinobi/Chatgpt-desktop/releases/latest) page
 
 ## Install tauri tools
 
